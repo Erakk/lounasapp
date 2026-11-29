@@ -36,6 +36,12 @@ describe('placeWeight', () => {
 describe('buildOptions', () => {
   const all = filterPlaces(PLACES, { ...DEFAULT_FILTERS, maxDistanceM: null }, MON_NOON);
 
+  it('never draws a 👎 place', () => {
+    const target = buildOptions(all, new Map(), S, MON_NOON).find((o) => o.kind === 'place')!;
+    const stats = new Map([[target.id, st({ disliked: true })]]);
+    expect(buildOptions(all, stats, S, MON_NOON).some((o) => o.id === target.id)).toBe(false);
+  });
+
   it('only includes places with lunch today and confirmed info by default', () => {
     const sunday = buildOptions(all, new Map(), S, SUN_NOON);
     const monday = buildOptions(all, new Map(), S, MON_NOON);

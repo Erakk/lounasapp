@@ -9,10 +9,10 @@ import { filterPlaces } from '../domain/filters';
 import { weekdayOf } from '../domain/openingHours';
 import { buildOptions, pickRandom, type RandomOption } from '../domain/randomPick';
 import { distanceLabel, hoursToday, priceLabel } from '../domain/format';
-import { relativeDay } from '../domain/stats';
-import { useAllStats } from '../db/hooks';
-import { addVisit, removeVisit } from '../db/repo';
-import { selectFilters, useFilters } from '../state/filterStore';
+import { relativeDay, type PlaceStats } from '../domain/stats';
+import { logVisit, useEffectiveFilters, useStats } from '../state/shared';
+import { confirmTodayVisit } from '../components/VisitPanel';
+
 import { selectRandomSettings, useRandomSettings } from '../state/randomStore';
 import { useToast } from '../state/toastStore';
 import { fi } from '../i18n/fi';
@@ -22,9 +22,9 @@ type Phase = 'rolling' | 'result' | 'done' | 'empty';
 export function RandomScreen() {
   const navigate = useNavigate();
   const reduceMotion = useReducedMotion();
-  const filters = useFilters(useShallow(selectFilters));
+  const filters = useEffectiveFilters();
   const settings = useRandomSettings(useShallow(selectRandomSettings));
-  const stats = useAllStats();
+  const stats = useStats();
   const showToast = useToast((s) => s.show);
 
   const places = usePlaces();
@@ -107,9 +107,10 @@ export function RandomScreen() {
   const go = async () => {
     if (!winner) return;
     if (winner.kind === 'place') {
-      const v = await addVisit(winner.place.id, filters.groupSize ?? undefined);
+      if (!confirmTodayVisit(stats.get(winner.place.id))) return;
+      const undo = await logVisit(winner.place.id, filters.groupSize ?? undefined);
       navigator.vibrate?.([20, 40, 20]);
-      showToast(fi.visits.logged(winner.place.name), { label: fi.visits.undo, run: () => void removeVisit(v.id) });
+      showToast(fi.visits.logged(winner.place.name), { label: fi.visits.undo, run: undo });
     }
     setConfettiKey((k) => k + 1);
     setPhase('done');
@@ -169,7 +170,7 @@ export function RandomScreen() {
               className="relative mx-auto max-w-[300px] overflow-hidden rounded-[28px] bg-surface text-ink shadow-[0_30px_60px_rgb(0_0_0/.25)]"
               aria-live="polite"
             >
-              {winner.kind === 'place' ? <PlaceWinner option={winner} lastVisited={stats.get(winner.place.id)?.lastVisited} now={now} /> : <ClusterWinner option={winner} />}
+              {winner.kind === 'place' ? <PlaceWinner option={winner} stats={stats.get(winner.place.id)} now={now} /> : <ClusterWinner option={winner} />}
             </motion.div>
           )}
 
@@ -210,8 +211,9 @@ export function RandomScreen() {
   );
 }
 
-function PlaceWinner({ option, lastVisited, now }: { option: Extract<RandomOption, { kind: 'place' }>; lastVisited?: string; now: Date }) {
+function PlaceWinner({ option, stats, now }: { option: Extract<RandomOption, { kind: 'place' }>; stats?: PlaceStats; now: Date }) {
   const p = option.place;
+  const lastVisited = stats?.lastVisited;
   const cat = CATEGORIES.find((c) => c.id === p.categories[0])!;
   const hours = hoursToday(p, now);
   const price = priceLabel(p);
@@ -232,6 +234,11 @@ function PlaceWinner({ option, lastVisited, now }: { option: Extract<RandomOptio
           <span>{cat.label}</span>
           {lastVisited && <span>Käyty {relativeDay(lastVisited)}</span>}
         </p>
+        {!!stats?.todayBy?.length && (
+          <p role="status" className="mt-2 rounded-lg bg-accent-soft px-2.5 py-1.5 text-xs font-bold text-accent-text">
+            ⚠️ {fi.group.today(stats.todayBy.join(', '))}
+          </p>
+        )}
         {p.info[0] && <p className="mt-2 text-xs text-ink-2">{p.info[0]}</p>}
         <div className="mt-3 flex flex-wrap gap-2 text-xs font-bold">
           {p.links.lunchList && (

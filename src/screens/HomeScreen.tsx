@@ -9,7 +9,7 @@ import { activeFilterCount, filterPlaces, widerArea, type SortKey } from '../dom
 import { isOpenForLunch } from '../domain/openingHours';
 import { selectFilters, useFilters } from '../state/filterStore';
 import { fi } from '../i18n/fi';
-import { useAllStats } from '../db/hooks';
+import { useEffectiveFilters, useStats } from '../state/shared';
 
 const SORTS: SortKey[] = ['distance', 'price', 'rating', 'stale', 'name'];
 
@@ -21,7 +21,8 @@ export function HomeScreen() {
 
   const places = usePlaces();
   const now = useMemo(() => new Date(), []);
-  const stats = useAllStats();
+  const stats = useStats();
+  const eff = useEffectiveFilters(); // + "Mukana tänään" (group size, diets)
   // "N auki nyt" counts the chosen area only, like the list.
   const area = filters.maxDistanceM;
   const openCount = useMemo(
@@ -31,8 +32,8 @@ export function HomeScreen() {
   const wider = widerArea(area);
 
   // Category tile counts reflect the other filters, so the numbers match what you'd get by tapping.
-  const counts = useMemo(() => countByCategory(filterPlaces(places, { ...filters, categories: [] }, now, stats)), [places, filters, now, stats]);
-  const results = useMemo(() => filterPlaces(places, filters, now, stats), [places, filters, now, stats]);
+  const counts = useMemo(() => countByCategory(filterPlaces(places, { ...eff, categories: [] }, now, stats)), [places, eff, now, stats]);
+  const results = useMemo(() => filterPlaces(places, eff, now, stats), [places, eff, now, stats]);
   const filterCount = activeFilterCount(filters);
   const anyActive = filterCount > 0 || filters.categories.length > 0;
 

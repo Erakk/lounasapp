@@ -2,15 +2,14 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import maplibregl, { type Map as MlMap, type Marker } from 'maplibre-gl';
 import 'maplibre-gl/dist/maplibre-gl.css';
-import { useShallow } from 'zustand/react/shallow';
 import { CATEGORIES, CLUSTERS, tileBg } from '../data/categories';
 import { filterPlaces } from '../domain/filters';
 import { bounds, circlePolygon, groupSpots, radiusForWalk, type MapSpot } from '../domain/geo';
-import { useAllStats } from '../db/hooks';
+import { useEffectiveFilters, useStats } from '../state/shared';
 import { usePlaces } from '../state/usePlaces';
 import { useOrigin, type Origin } from '../state/originStore';
 import { useToast } from '../state/toastStore';
-import { selectFilters, useFilters } from '../state/filterStore';
+import { useFilters } from '../state/filterStore';
 import { PlaceCard } from '../components/PlaceCard';
 import { fi } from '../i18n/fi';
 
@@ -38,8 +37,8 @@ export default function MapScreen() {
   const homeRef = useRef<Marker>();
   const places = usePlaces();
 
-  const filters = useFilters(useShallow(selectFilters));
-  const stats = useAllStats();
+  const filters = useEffectiveFilters();
+  const stats = useStats();
   const now = useMemo(() => new Date(), []);
   const visible = useMemo(() => filterPlaces(places, filters, now, stats), [places, filters, now, stats]);
   const spots = useMemo(() => groupSpots(visible), [visible]);

@@ -1,0 +1,131 @@
+rules_version = '2';
+
+// Access rules for Lounas groups. Layout and field meanings: src/group/model.ts.
+// Principles:
+//   - Only members can read or write a group's data; nothing is public.
+//   - The owner adds and removes members (by username); anyone can leave.
+//   - People can only write their own marks, notes and visits (the owner may delete anything, for clean-up).
+//   - A username belongs to the account whose login address is <username>@lounasapp.invalid.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() { return request.auth != null; }
+    function me() { return request.auth.uid; }
+    function groupPath(gid) { return /databases/$(database)/documents/groups/$(gid); }
+    function isMember(gid) { return signedIn() && me() in get(groupPath(gid)).data.memberUids; }
+    function isOwner(gid) { return signedIn() && get(groupPath(gid)).data.ownerUid == me(); }
+    // During a batched write (create group + own member doc, add member + member doc) look at the result.
+    function ownerAfter(gid) { return signedIn() && getAfter(groupPath(gid)).data.ownerUid == me(); }
+    function memberAfter(gid, uid) { return uid in getAfter(groupPath(gid)).data.memberUids; }
+    function onlyKeys(keys) { return request.resource.data.keys().hasOnly(keys); }
+    function text(v, max) { return v is string && v.size() <= max; }
+    function diets(v) { return v is list && v.size() <= 5; }
+
+    match /users/{uid} {
+      allow get: if signedIn();
+      allow create: if signedIn() && me() == uid
+        && onlyKeys(['username', 'createdAt'])
+        && getAfter(/databases/$(database)/documents/usernames/$(request.resource.data.username)).data.uid == uid;
+      allow delete: if signedIn() && me() == uid; // deleting your own account
+    }
+
+    match /usernames/{name} {
+      allow get: if signedIn();
+      allow create: if signedIn()
+        && name.matches('^[a-z0-9][a-z0-9._-]{2,19}$')
+        && request.auth.token.email == name + '@lounasapp.invalid'
+        && onlyKeys(['uid']) && request.resource.data.uid == me();
+      allow delete: if signedIn() && resource.data.uid == me();
+    }
+
+    match /groups/{gid} {
+      allow read: if signedIn() && me() in resource.data.memberUids;
+
+      allow create: if signedIn()
+        && onlyKeys(['name', 'ownerUid', 'memberUids', 'createdAt', 'base'])
+        && request.resource.data.ownerUid == me()
+        && request.resource.data.memberUids == [me()]
+        && text(request.resource.data.name, 40) && request.resource.data.name.size() > 0;
+
+      // Owner: rename, set the home base, add or remove members – but stays owner and member.
+      allow update: if signedIn() && resource.data.ownerUid == me()
+        && onlyKeys(['name', 'ownerUid', 'memberUids', 'createdAt', 'base'])
+        && request.resource.data.ownerUid == me()
+        && me() in request.resource.data.memberUids
+        && request.resource.data.memberUids.size() <= 30
+        && request.resource.data.createdAt == resource.data.createdAt
+        && text(request.resource.data.name, 40) && request.resource.data.name.size() > 0;
+
+      // Anyone else may only take themself off the member list.
+      allow update: if signedIn() && me() in resource.data.memberUids && resource.data.ownerUid != me()
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['memberUids'])
+        && request.resource.data.memberUids == resource.data.memberUids.removeAll([me()]);
+
+      allow delete: if signedIn() && resource.data.ownerUid == me();
+
+      match /members/{uid} {
+        allow read: if isMember(gid);
+        // The owner creates member docs for people on the member list; the name must be that user's username.
+        allow create: if ownerAfter(gid) && memberAfter(gid, uid)
+          && onlyKeys(['username', 'diets'])
+          && request.resource.data.username == get(/databases/$(database)/documents/users/$(uid)).data.username
+          && diets(request.resource.data.diets);
+        // Members edit only their own diets.
+        allow update: if isMember(gid) && me() == uid
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['diets'])
+          && diets(request.resource.data.diets);
+        allow delete: if signedIn() && (me() == uid || isOwner(gid));
+      }
+
+      match /visits/{vid} {
+        allow read: if isMember(gid);
+        allow create: if isMember(gid)
+          && onlyKeys(['placeId', 'uid', 'date'])
+          && request.resource.data.uid == me()
+          && text(request.resource.data.placeId, 80) && text(request.resource.data.date, 40);
+        allow delete: if signedIn() && ((resource.data.uid == me() && isMember(gid)) || isOwner(gid));
+      }
+
+      match /marks/{markId} {
+        allow read: if isMember(gid);
+        allow create, update: if isMember(gid)
+          && markId == request.resource.data.placeId + '_' + me()
+          && onlyKeys(['placeId', 'uid', 'fav', 'dislike', 'updatedAt'])
+          && request.resource.data.uid == me()
+          && request.resource.data.fav is bool && request.resource.data.dislike is bool
+          && text(request.resource.data.updatedAt, 40);
+        allow delete: if signedIn() && (resource.data.uid == me() || isOwner(gid));
+      }
+
+      match /notes/{nid} {
+        allow read: if isMember(gid);
+        allow create: if isMember(gid)
+          && onlyKeys(['placeId', 'uid', 'text', 'stars', 'tags', 'date', 'updated'])
+          && request.resource.data.uid == me()
+          && text(request.resource.data.placeId, 80)
+          && text(request.resource.data.text, 2000)
+          && request.resource.data.tags is list && request.resource.data.tags.size() <= 10
+          && (!('stars' in request.resource.data) || (request.resource.data.stars is int && request.resource.data.stars >= 1 && request.resource.data.stars <= 5));
+        allow update: if isMember(gid) && resource.data.uid == me()
+          && onlyKeys(['placeId', 'uid', 'text', 'stars', 'tags', 'date', 'updated'])
+          && request.resource.data.uid == me()
+          && request.resource.data.placeId == resource.data.placeId
+          && text(request.resource.data.text, 2000)
+          && request.resource.data.tags is list && request.resource.data.tags.size() <= 10
+          && (!('stars' in request.resource.data) || (request.resource.data.stars is int && request.resource.data.stars >= 1 && request.resource.data.stars <= 5));
+        allow delete: if signedIn() && ((resource.data.uid == me() && isMember(gid)) || isOwner(gid));
+      }
+
+      // "Mukana tänään": anyone in the group may tick who is coming, but only members can be ticked.
+      match /days/{day} {
+        allow read: if isMember(gid);
+        allow create, update: if isMember(gid)
+          && onlyKeys(['present', 'updatedBy'])
+          && request.resource.data.updatedBy == me()
+          && request.resource.data.present is list
+          && get(groupPath(gid)).data.memberUids.hasAll(request.resource.data.present);
+        allow delete: if isOwner(gid);
+      }
+    }
+  }
+}

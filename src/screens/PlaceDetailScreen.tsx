@@ -7,8 +7,7 @@ import { isOpenForLunch } from '../domain/openingHours';
 import { Badge } from '../components/PlaceCard';
 import { VisitPanel } from '../components/VisitPanel';
 import { NotesSection } from '../components/NotesSection';
-import { usePlaceStats } from '../db/hooks';
-import { setFavourite, setHidden } from '../db/repo';
+import { setDisliked, setFavourite, setHidden, useGroupMode, usePlaceStats } from '../state/shared';
 import { useToast } from '../state/toastStore';
 import { fi } from '../i18n/fi';
 
@@ -17,6 +16,10 @@ export function PlaceDetailScreen() {
   const navigate = useNavigate();
   const place = usePlace(id);
   const stats = usePlaceStats(id ?? '');
+  const { on: group } = useGroupMode();
+  // In a group ♥ / 👎 are my own marks; the names of everyone who marked show under the title.
+  const myFav = group ? !!stats.mine?.fav : stats.favourite;
+  const myDislike = group ? !!stats.mine?.dislike : stats.disliked;
   const showToast = useToast((s) => s.show);
 
 
@@ -52,15 +55,15 @@ export function PlaceDetailScreen() {
         </button>
         <button
           type="button"
-          aria-pressed={stats.favourite}
-          aria-label={stats.favourite ? fi.prefs.unfavourite : fi.prefs.favourite}
+          aria-pressed={myFav}
+          aria-label={myFav ? fi.prefs.unfavourite : fi.prefs.favourite}
           onClick={() => {
-            void setFavourite(place.id, !stats.favourite);
-            if (!stats.favourite) showToast(fi.prefs.favAdded);
+            void setFavourite(place.id, !myFav);
+            if (!myFav) showToast(fi.prefs.favAdded);
           }}
-          className={`absolute top-4 right-4 grid size-10 place-items-center rounded-[14px] bg-white/85 text-xl ${stats.favourite ? 'text-[#A8283B]' : 'text-[#1F2421]'}`}
+          className={`absolute top-4 right-4 grid size-10 place-items-center rounded-[14px] bg-white/85 text-xl ${myFav ? 'text-[#A8283B]' : 'text-[#1F2421]'}`}
         >
-          {stats.favourite ? '♥' : '♡'}
+          {myFav ? '♥' : '♡'}
         </button>
       </div>
 
@@ -80,6 +83,26 @@ export function PlaceDetailScreen() {
               {distanceDetail(place)}
             </span>
           </p>
+
+          {group && (!!stats.favBy?.length || !!stats.dislikeBy?.length) && (
+            <p className="mt-2 flex flex-wrap gap-x-3 text-xs font-semibold text-ink-2">
+              {!!stats.favBy?.length && <span className="text-accent-text">{fi.group.favBy(stats.favBy.join(', '))}</span>}
+              {!!stats.dislikeBy?.length && <span>{fi.group.dislikeBy(stats.dislikeBy.join(', '))}</span>}
+            </p>
+          )}
+          <button
+            type="button"
+            aria-pressed={myDislike}
+            onClick={() => {
+              void setDisliked(place.id, !myDislike);
+              if (!myDislike) showToast(fi.prefs.dislikeAdded);
+            }}
+            className={`mt-2.5 inline-flex min-h-9 items-center gap-1.5 rounded-full border px-3 text-xs font-bold ${
+              myDislike ? 'border-ink bg-ink text-bg' : 'border-line text-ink-2'
+            }`}
+          >
+            👎 {myDislike ? fi.prefs.undislike : fi.prefs.dislike}
+          </button>
 
           {place.links.lunchList && (
             <a

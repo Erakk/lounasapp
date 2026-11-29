@@ -26,6 +26,8 @@ export interface PlacePref {
   placeId: string;
   favourite?: boolean;
   hidden?: boolean;
+  /** 👎 – left out of the random pick. */
+  disliked?: boolean;
 }
 
 /**

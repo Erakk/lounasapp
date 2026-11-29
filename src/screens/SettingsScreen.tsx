@@ -6,8 +6,9 @@ import { FilterControls } from '../components/FilterControls';
 import { OriginPicker } from '../components/OriginPicker';
 import { CategoryChips } from '../components/CategoryChips';
 import { BackupControls } from '../components/BackupControls';
+import { GroupSettings } from '../components/GroupSettings';
 import { activeFilterCount, filterPlaces } from '../domain/filters';
-import { useAllStats } from '../db/hooks';
+import { useEffectiveFilters, useStats } from '../state/shared';
 import { selectFilters, useFilters } from '../state/filterStore';
 import { selectRandomSettings, useRandomSettings } from '../state/randomStore';
 import { useTheme, type ThemeChoice } from '../state/themeStore';
@@ -27,9 +28,10 @@ export function SettingsScreen() {
   const setRandom = useRandomSettings((s) => s.set);
   const { theme, setTheme } = useTheme();
   const places = usePlaces();
-  const stats = useAllStats();
+  const stats = useStats();
+  const eff = useEffectiveFilters();
   const now = useMemo(() => new Date(), []);
-  const count = useMemo(() => filterPlaces(places, filters, now, stats).length, [places, filters, now, stats]);
+  const count = useMemo(() => filterPlaces(places, eff, now, stats).length, [places, eff, now, stats]);
   const filterCount = activeFilterCount(filters) + filters.categories.length;
 
   // Other screens link to a section: /asetukset?osio=arvonta
@@ -54,6 +56,10 @@ export function SettingsScreen() {
           </Link>
         </div>
       </div>
+
+      <SettingsSection id="ryhma" title={fi.group.title}>
+        <GroupSettings />
+      </SettingsSection>
 
       <SettingsSection id="lahtopiste" title={fi.settings.origin} hint={fi.origin.intro}>
         <OriginPicker />

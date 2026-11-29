@@ -42,6 +42,7 @@ async function setPref(placeId: string, patch: Omit<PlacePref, 'placeId'>, d: Lo
 
 export const setFavourite = (placeId: string, favourite: boolean, d: LounasDB = db) => setPref(placeId, { favourite }, d);
 export const setHidden = (placeId: string, hidden: boolean, d: LounasDB = db) => setPref(placeId, { hidden }, d);
+export const setDisliked = (placeId: string, disliked: boolean, d: LounasDB = db) => setPref(placeId, { disliked }, d);
 
 // ── Backup (export / import) ────────────────────────────
 

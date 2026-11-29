@@ -55,7 +55,10 @@ export function placeWeight(p: Place, s: PlaceStats | undefined, settings: Rando
 export function buildOptions(places: Place[], stats: StatsMap, settings: RandomSettings, now: Date): RandomOption[] {
   const today = weekdayOf(now);
   const eligible = places.filter(
-    (p) => (!settings.lunchTodayOnly || (p.lunchHours[today]?.length ?? 0) > 0) && (!settings.skipUnverified || p.status === 'open'),
+    (p) =>
+      !stats.get(p.id)?.disliked && // 👎 places are never drawn
+      (!settings.lunchTodayOnly || (p.lunchHours[today]?.length ?? 0) > 0) &&
+      (!settings.skipUnverified || p.status === 'open'),
   );
 
   const options: RandomOption[] = [];

@@ -1,15 +1,17 @@
 import { useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import { placeById } from '../data/places';
-import { useAllNotes, useAllStats, useAllVisits } from '../db/hooks';
-import { setHidden } from '../db/repo';
+import { setDisliked, setHidden, useAllNoteRows, useAllVisitRows, useGroupMode, useStats } from '../state/shared';
+import { buildFeed } from '../group/model';
 import { daysSince, formatDate, relativeDay } from '../domain/stats';
 import { fi } from '../i18n/fi';
 
 export function MineScreen() {
-  const stats = useAllStats();
-  const visits = useAllVisits();
-  const notes = useAllNotes();
+  const stats = useStats();
+  const visits = useAllVisitRows();
+  const notes = useAllNoteRows();
+  const { on: group, data } = useGroupMode();
+  const feed = useMemo(() => (group && data ? buildFeed(data, 15) : []), [group, data]);
 
   const now = new Date();
   const derived = useMemo(() => {
@@ -22,6 +24,8 @@ export function MineScreen() {
         .sort((a, b) => a.s.lastVisited!.localeCompare(b.s.lastVisited!))
         .slice(0, 5),
       hidden: rows.filter((r) => r.s.hidden),
+      // My own 👎 (in a group only mine can be undone here; others' show on the place page).
+      disliked: rows.filter((r) => (r.s.mine ? r.s.mine.dislike : r.s.disliked)),
       places: rows.filter((r) => r.s.visitCount > 0).length,
     };
   }, [stats]);
@@ -34,8 +38,8 @@ export function MineScreen() {
 
   return (
     <div className="px-4 pt-6 pb-8">
-      <h1 className="font-display text-[26px] font-bold">{fi.mine.title}</h1>
-      <p className="mt-0.5 text-[13px] text-ink-2">{fi.mine.subtitle}</p>
+      <h1 className="font-display text-[26px] font-bold">{group && data ? `${fi.mine.title} · ${data.group.name}` : fi.mine.title}</h1>
+      <p className="mt-0.5 text-[13px] text-ink-2">{group && data ? fi.group.shared(data.group.name) : fi.mine.subtitle}</p>
 
       <dl className="mt-4 grid grid-cols-2 gap-2.5">
         <Stat label={fi.mine.statVisits} value={visits.length} />
@@ -45,6 +49,18 @@ export function MineScreen() {
       </dl>
 
       {!hasData && <p className="mt-5 rounded-[18px] bg-surface p-4 text-sm text-ink-2 shadow-card">{fi.mine.empty}</p>}
+
+      {group && (
+        <Section title={fi.group.feed}>
+          {feed.length === 0 && <p className="py-2.5 text-sm text-ink-2">{fi.group.feedEmpty}</p>}
+          {feed.map((f, i) => (
+            <Link key={`${f.kind}-${f.at}-${i}`} to={`/paikka/${f.placeId}`} className="flex items-center justify-between gap-2 border-b border-line py-2.5 text-sm last:border-0">
+              <span className="truncate">{fi.group.feedItem[f.kind](f.who, placeById.get(f.placeId)?.name ?? f.placeId)}</span>
+              <span className="flex-none text-[11px] font-semibold text-ink-3">{relativeDay(f.at)}</span>
+            </Link>
+          ))}
+        </Section>
+      )}
 
       {derived.top.length > 0 && (
         <Section title={fi.mine.top}>
@@ -83,6 +99,21 @@ export function MineScreen() {
                 <span className="line-clamp-2">{n.text || n.tags.join(', ')}</span>
               </div>
             </Link>
+          ))}
+        </Section>
+      )}
+
+      {derived.disliked.length > 0 && (
+        <Section title={`👎 ${fi.mine.disliked}`} hint={fi.mine.dislikedHint}>
+          {derived.disliked.map(({ place }) => (
+            <div key={place.id} className="flex items-center justify-between border-b border-line py-2 last:border-0">
+              <Link to={`/paikka/${place.id}`} className="truncate text-sm font-semibold">
+                {place.name}
+              </Link>
+              <button type="button" onClick={() => void setDisliked(place.id, false)} className="ml-2 rounded-lg px-2 py-1 text-xs font-bold text-accent-text">
+                {fi.mine.restore}
+              </button>
+            </div>
           ))}
         </Section>
       )}

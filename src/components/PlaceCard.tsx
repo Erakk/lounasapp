@@ -40,6 +40,8 @@ export function PlaceCard({ place, now, stats }: { place: Place; now: Date; stat
         </div>
         <div className="mt-1.5 flex flex-wrap gap-1.5">
           {open && <Badge tone="open">{fi.card.openNow}</Badge>}
+          {!!stats?.todayBy?.length && <Badge tone="warn">{fi.card.today(stats.todayBy.join(', '))}</Badge>}
+          {stats?.disliked && <Badge>👎 {fi.card.notDrawn}</Badge>}
           {stats && stats.visitCount > 0 && (
             <Badge tone="mine">
               {fi.visits.badge(stats.visitCount)}

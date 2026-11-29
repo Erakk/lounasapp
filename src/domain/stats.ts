@@ -7,9 +7,16 @@ export interface PlaceStats {
   noteCount: number;
   favourite: boolean;
   hidden: boolean;
+  /** Left out of the random pick: own 👎, or in a group a 👎 from someone coming today (anyone, if nobody is ticked). */
+  disliked: boolean;
+  /** Group mode only: who marked ♥ / 👎 (usernames), who already ate here today, and my own marks. */
+  favBy?: string[];
+  dislikeBy?: string[];
+  todayBy?: string[];
+  mine?: { fav: boolean; dislike: boolean };
 }
 
-export const EMPTY_STATS: PlaceStats = { visitCount: 0, noteCount: 0, favourite: false, hidden: false };
+export const EMPTY_STATS: PlaceStats = { visitCount: 0, noteCount: 0, favourite: false, hidden: false, disliked: false };
 
 /** Per-place summary of the user's own data. Pure: easy to test, cheap to recompute (~hundreds of rows). */
 export function buildStats(visits: Visit[], notes: Note[], prefs: PlacePref[]): Map<string, PlaceStats> {
@@ -40,6 +47,7 @@ export function buildStats(visits: Visit[], notes: Note[], prefs: PlacePref[]): 
     const s = get(p.placeId);
     s.favourite = !!p.favourite;
     s.hidden = !!p.hidden;
+    s.disliked = !!p.disliked;
   }
   return out;
 }

@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import type { Note } from '../db/db';
-import { addNote, deleteNote, updateNote } from '../db/repo';
-import { useNotes } from '../db/hooks';
+import { addNote, deleteNote, updateNote, useGroupMode, usePlaceNotes, usePlaceStats, type NoteRow } from '../state/shared';
 import { formatDate } from '../domain/stats';
 import { useToast } from '../state/toastStore';
 import { fi } from '../i18n/fi';
@@ -12,7 +11,10 @@ type Draft = Pick<Note, 'text' | 'stars' | 'tags'>;
 const EMPTY: Draft = { text: '', stars: undefined, tags: [] };
 
 export function NotesSection({ placeId }: { placeId: string }) {
-  const notes = useNotes(placeId);
+  const notes = usePlaceNotes(placeId);
+  const stats = usePlaceStats(placeId);
+  const { on: group, data, uid } = useGroupMode();
+  const isOwner = group && !!uid && data?.group.ownerUid === uid;
   const showToast = useToast((s) => s.show);
   const [editing, setEditing] = useState<string | 'new' | null>(null);
 
@@ -23,7 +25,7 @@ export function NotesSection({ placeId }: { placeId: string }) {
     showToast(fi.notes.saved);
   };
 
-  const remove = async (n: Note) => {
+  const remove = async (n: NoteRow) => {
     await deleteNote(n.id);
     showToast(fi.notes.deleted, {
       label: fi.visits.undo,
@@ -34,7 +36,12 @@ export function NotesSection({ placeId }: { placeId: string }) {
   return (
     <section className="mt-5">
       <div className="mb-2.5 flex items-center justify-between">
-        <h2 className="text-base font-extrabold">{fi.notes.title}</h2>
+        <h2 className="text-base font-extrabold">
+          {group ? fi.notes.groupTitle : fi.notes.title}
+          {group && stats.avgStars !== undefined && (
+            <span className="ml-2 text-[13px] font-bold text-amber">★ {stats.avgStars.toLocaleString('fi-FI')}</span>
+          )}
+        </h2>
         {editing === null && (
           <button type="button" onClick={() => setEditing('new')} className="text-[13px] font-bold text-accent-text">
             + {fi.notes.add}
@@ -58,7 +65,10 @@ export function NotesSection({ placeId }: { placeId: string }) {
                 <span className="text-[13px] tracking-[1px] text-amber" aria-label={n.stars ? `${n.stars} / 5` : undefined}>
                   {n.stars ? '★'.repeat(n.stars) + '☆'.repeat(5 - n.stars) : ''}
                 </span>
-                <span className="text-[11px] font-semibold text-ink-3">{formatDate(n.date)}</span>
+                <span className="text-[11px] font-semibold text-ink-3">
+                  {n.who ? `${n.who} · ` : ''}
+                  {formatDate(n.date)}
+                </span>
               </div>
               {n.text && <p className="mt-1 whitespace-pre-wrap">{n.text}</p>}
               {n.tags.length > 0 && (
@@ -70,14 +80,18 @@ export function NotesSection({ placeId }: { placeId: string }) {
                   ))}
                 </div>
               )}
-              <div className="mt-2 flex gap-3 text-xs font-bold">
-                <button type="button" onClick={() => setEditing(n.id)} className="text-ink-2 hover:text-ink">
-                  {fi.notes.edit}
-                </button>
-                <button type="button" onClick={() => void remove(n)} className="text-ink-3 hover:text-accent-text">
-                  {fi.notes.delete}
-                </button>
-              </div>
+              {(n.mine || isOwner) && (
+                <div className="mt-2 flex gap-3 text-xs font-bold">
+                  {n.mine && (
+                    <button type="button" onClick={() => setEditing(n.id)} className="text-ink-2 hover:text-ink">
+                      {fi.notes.edit}
+                    </button>
+                  )}
+                  <button type="button" onClick={() => void remove(n)} className="text-ink-3 hover:text-accent-text">
+                    {fi.notes.delete}
+                  </button>
+                </div>
+              )}
             </li>
           ),
         )}
