@@ -521,3 +521,31 @@ The app now lets you choose any starting point inside the City of Tampere, so th
 **Gaps:**
 - **No price:** 190 of the 362 places have none: 137 of the new ones and 53 of the central ones. Most lounaat.info pages say "katso lounaslista ravintolan sivuilta" and the restaurant's own page shows only the daily menu.
 - **Estimated lunch hours:** where only opening hours were known, the place's info says "Lounasaika arvio".
+
+---
+
+## 10. Discounts (2.12.2026)
+
+Discounts for students, pensioners, children and others are stored in `data/discounts.ts`, with a source for each. `npm run data` merges them into the price fields (`student`, `pensioner`) and into the place page as "Alennukset: …".
+
+**Method:**
+1. **lounaat.info:** offer and price lines from the saved place pages (311).
+2. **Own websites:** every place's site (337 checked), the home page plus up to three price, lunch or menu pages, searched for opiskelij*, eläkeläi*, alennus, Kela, lapset, ikävuosi and percentages. Navigation and advertising text was discarded.
+3. **Chain rules:** confirmed on several of the chain's own pages, then applied to the chain's other places in Tampere:
+   - **Ståhlberg:** students −10 %, a pensioner price 13–15, children 1 €/year of age.
+   - **Linkosuo:** students and pensioners −10 % off lunch.
+   - **Juvenes / Sodexo / Compass campus restaurants:** the Kela student price of €3.10.
+   - **Zarillo:** a student burger meal for €8.20.
+
+**Result:** discount information for **85 of 394 places (22 %)**, up from 33 (8 %):
+- **Students:** 55 places.
+- **Pensioners:** 35 places.
+- **Children:** 43 places.
+- **Exact prices:** 23 places have an exact student or pensioner price; the rest describe the discount in text (−10 %, −1 €, "kysy kassalta").
+
+**Left out:**
+- **Expired offers:** Wigren's student and pensioner discount ended 30.11.2026.
+- **Not lunch discounts:** hotel and club discounts such as Scandic Friends, and Ratina's general "Opiskelijaedut" link.
+- **Rax:** only a Tradeka member discount (−20 %) was found; the site mentions student and pensioner benefits without details.
+
+**Gap:** most small places don't publish discounts online. Many give one (often −10 % at the till), but that only shows up by asking or visiting.

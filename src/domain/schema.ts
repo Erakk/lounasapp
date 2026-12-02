@@ -12,6 +12,8 @@ export const TimeRangeSchema = z
 export const FORMATS = ['buffet', 'plated', 'salad_main', 'soup', 'by_weight', 'counter'] as const;
 export const INCLUDES = ['salad', 'soup', 'bread', 'drink', 'coffee', 'dessert'] as const;
 export const DIETS = ['vegan', 'vegetarian', 'gluten_free', 'lactose_free', 'halal'] as const;
+/** Known lunch discounts (data/discounts.ts): students, pensioners, children. */
+export const DISCOUNTS = ['student', 'pensioner', 'kids'] as const;
 export const RISK_REASONS = [
   'spicy',
   'raw_fish',
@@ -71,6 +73,8 @@ export const PlaceSchema = z.object({
     lunchListCheckedAt: z.string().optional(),
     phone: z.string().optional(),
   }),
+  /** Discounts we know of; empty = none known (not "none given"). */
+  discounts: z.array(z.enum(DISCOUNTS)),
   info: z.array(z.string()),
   status: z.enum(STATUSES),
   verifiedAt: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
@@ -78,6 +82,7 @@ export const PlaceSchema = z.object({
 
 export type Place = z.infer<typeof PlaceSchema>;
 export type TimeRange = z.infer<typeof TimeRangeSchema>;
+export type DiscountKind = (typeof DISCOUNTS)[number];
 export type Format = (typeof FORMATS)[number];
 export type Include = (typeof INCLUDES)[number];
 export type Diet = (typeof DIETS)[number];

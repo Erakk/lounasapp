@@ -1,6 +1,6 @@
 import { useShallow } from 'zustand/react/shallow';
 import { PRICE_OPTIONS, WALK_OPTIONS } from '../domain/filters';
-import { DIETS, FORMATS } from '../domain/schema';
+import { DIETS, DISCOUNTS, FORMATS, type DiscountKind } from '../domain/schema';
 import { selectFilters, useFilters } from '../state/filterStore';
 import { GroupStepper, Segmented, SubHeading, Switch, Toggle } from './SettingsControls';
 import { fi } from '../i18n/fi';
@@ -9,6 +9,8 @@ import { fi } from '../i18n/fi';
 export function FilterControls() {
   const f = useFilters(useShallow(selectFilters));
   const { set, toggleFormat, toggleDiet } = useFilters(useShallow((s) => ({ set: s.set, toggleFormat: s.toggleFormat, toggleDiet: s.toggleDiet })));
+  const discounts = f.discounts ?? [];
+  const setDiscount = (d: DiscountKind, on: boolean) => set({ discounts: on ? [...new Set([...discounts, d])] : discounts.filter((x) => x !== d) });
 
   return (
     <>
@@ -53,6 +55,10 @@ export function FilterControls() {
       </div>
 
       <SubHeading>{fi.filters.sections.other}</SubHeading>
+      {DISCOUNTS.map((d) => (
+        <Switch key={d} label={fi.filters.discounts[d]} checked={discounts.includes(d)} onChange={(on) => setDiscount(d, on)} />
+      ))}
+      <p className="mb-1 text-xs text-ink-3">{fi.filters.discountHint}</p>
       <Switch label={fi.filters.openNow} checked={f.openNow} onChange={(openNow) => set({ openNow })} />
       <Switch label={fi.filters.favouritesOnly} checked={f.favouritesOnly} onChange={(favouritesOnly) => set({ favouritesOnly })} />
       <Switch label={fi.filters.hideHighRisk} hint={fi.filters.hideHighRiskHint} checked={f.hideHighRisk} onChange={(hideHighRisk) => set({ hideHighRisk })} />

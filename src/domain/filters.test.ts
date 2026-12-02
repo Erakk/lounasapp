@@ -22,6 +22,18 @@ describe('filterPlaces', () => {
     expect(r.length).toBe(PLACES.filter((p) => p.status !== 'closed').length);
   });
 
+  it('filters by known discounts, every selected one required', () => {
+    const all = f({ maxDistanceM: null });
+    const pensioner = filterPlaces(PLACES, { ...all, discounts: ['pensioner'] }, MON_NOON);
+    expect(pensioner.length).toBeGreaterThan(10);
+    expect(pensioner.every((p) => p.discounts.includes('pensioner'))).toBe(true);
+    const both = filterPlaces(PLACES, { ...all, discounts: ['pensioner', 'student'] }, MON_NOON);
+    expect(both.length).toBeLessThanOrEqual(pensioner.length);
+    expect(both.every((p) => p.discounts.includes('student'))).toBe(true);
+    expect(byId('plevna').discounts).toEqual([]); // "alennukset eivät koske lounasta"
+    expect(activeFilterCount({ ...all, discounts: ['kids'] })).toBe(1);
+  });
+
   it('widens the area step by step up to all of Tampere', () => {
     expect(widerArea(500)).toBe(1000);
     expect(widerArea(1000)).toBe(2000);

@@ -61,6 +61,7 @@
       "source": "Google"
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Lähin kebab Kehräsaaresta",
       "Avoinna myöhään",
@@ -139,6 +140,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Liikelounas 3 ruokalajia 35 €",
       "Kokoushuone 6–8 hengelle, juhlasali jopa 160 hengelle"
@@ -214,6 +216,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-22"
@@ -300,6 +303,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Kokki grillaa valitsemasi raaka-aineet (teppanyaki)",
       "Hinta vain kuvana sivuilla"
@@ -388,6 +392,7 @@
       "lunchListSource": "mall",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Ruuhkainen klo 11–13.30"
     ],
@@ -465,6 +470,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Päivän burger-ateria: pihvi naudasta, kanasta tai kasviksista"
     ],
@@ -539,6 +545,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-22"
@@ -615,6 +622,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Ei käteismaksua"
     ],
@@ -689,6 +697,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Päivän tarjousannokset 10,90–14 €",
       "Vuodesta 1988"
@@ -759,7 +768,13 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [
+      "student",
+      "pensioner",
+      "kids"
+    ],
     "info": [
+      "Alennukset: Opiskelija- ja eläkeläisetuja – kysy kassalta; Tradekan jäsenille −20 %; alle 3 v. maksutta",
       "Pizzaa, salaattia, lämmin pöytä ja pehmis"
     ],
     "status": "open",
@@ -835,6 +850,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Korealainen friteerattu kana, wok, salaatit"
     ],
@@ -904,6 +920,7 @@
     "links": {
       "website": "https://moipoke.fi/"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-22"
@@ -967,6 +984,7 @@
     "links": {
       "website": "https://www.koskikeskus.fi/store/super-kebab/"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-22"
@@ -1030,6 +1048,7 @@
     "links": {
       "website": "https://www.koskikeskus.fi/store/taco-bell-2/"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-22"
@@ -1093,6 +1112,7 @@
     "links": {
       "website": "https://www.koskikeskus.fi/store/fazer-cafe-2/"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-22"
@@ -1168,6 +1188,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [
       "Lappi-henkinen ravintola"
     ],
@@ -1239,6 +1260,7 @@
     "links": {
       "website": "https://www.arnolds.fi"
     },
+    "discounts": [],
     "info": [
       "Bagelit, salaatit ja toastit"
     ],
@@ -1312,6 +1334,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Uusi – lounasbuffet omistajan mukaan"
     ],
@@ -1382,6 +1405,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -1443,6 +1467,7 @@
     "links": {
       "website": "https://rapeegrill.com/"
     },
+    "discounts": [],
     "info": [
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
     ],
@@ -1537,6 +1562,11 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [
+      "student",
+      "pensioner",
+      "kids"
+    ],
     "info": [
       "Ei pöytävarauksia arkilounaalle",
       "Viikonlopun herkkulounas 17,90 €",
@@ -1613,6 +1643,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Ei varauksia lounasaikaan, 8+ sähköpostilla",
       "Läppärit kielletty arkisin 11–14"
@@ -1686,6 +1717,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Vain kaksi annosta päivässä"
     ],
@@ -1754,6 +1786,7 @@
       "reasons": []
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Salaatit, voileivät ja suolaiset leivonnaiset"
     ],
@@ -1831,7 +1864,11 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [
+      "kids"
+    ],
     "info": [
+      "Alennukset: Lapset saavat annokset puolikkaina",
       "Wokit ja salaatit pöytiin"
     ],
     "status": "open",
@@ -1916,6 +1953,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Noin 25 ruokaa miedosta erittäin tuliseen",
       "Paikat täyttyvät nopeasti lounaalla"
@@ -1992,6 +2030,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Annokset pääosin gluteenittomia ja laktoosittomia",
       "Kasvis/vegaani pyydettäessä"
@@ -2064,6 +2103,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -2135,6 +2175,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -2217,6 +2258,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Latinalainen/espanjalainen keittiö"
     ],
@@ -2297,6 +2339,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -2384,6 +2427,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Ranskalainen brasserie",
       "Päivän annoksia rajoitetusti",
@@ -2469,6 +2513,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Pikku santsi aina",
       "Alle 12 v. pääruoka puoleen hintaan"
@@ -2554,6 +2599,9 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [
+      "student"
+    ],
     "info": [
       "Kuusi kotiruoka-annosta päivittäin",
       "Edullisin kunnon lounas Kehräsaaren lähellä"
@@ -2629,6 +2677,10 @@
       "lunchListSource": "mall",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [
+      "student",
+      "pensioner"
+    ],
     "info": [
       "Hävikkilounas opiskelijoille ja eläkeläisille klo 13.30–14: 10 €",
       "Gluteenittomuutta ei voida taata"
@@ -2704,7 +2756,11 @@
     "links": {
       "website": "https://kauppahalli.tampere.fi/puodit/ravintolat/"
     },
+    "discounts": [
+      "student"
+    ],
     "info": [
+      "Alennukset: Opiskelija-alennus opiskelijakorttia näyttämällä",
       "Usein valittu Tampereen ja Suomen parhaaksi burgeriksi",
       "Sämpylät omasta leipomosta"
     ],
@@ -2779,6 +2835,9 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [
+      "kids"
+    ],
     "info": [
       "Afrikkalainen & karibialainen soul food",
       "Lapset puoleen hintaan"
@@ -2859,7 +2918,11 @@
     "links": {
       "website": "https://kauppahalli.tampere.fi/puodit/ravintolat/"
     },
+    "discounts": [
+      "student"
+    ],
     "info": [
+      "Alennukset: Opiskelija-alennus opiskelijakorttia näyttämällä",
       "Tonkatsu, udon-wok, poke"
     ],
     "status": "open",
@@ -2942,6 +3005,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Lohiravintola: pariloitu lohi, lohiburger, lohikeitto",
       "Ei kasvisannoksia"
@@ -3017,7 +3081,11 @@
     "links": {
       "website": "https://kauppahalli.tampere.fi/puodit/ravintolat/"
     },
+    "discounts": [
+      "student"
+    ],
     "info": [
+      "Alennukset: Opiskelija-alennus opiskelijakorttia näyttämällä",
       "Jättipyörykät",
       "Ota vuoronumero – jono liikkuu nopeasti"
     ],
@@ -3092,7 +3160,11 @@
     "links": {
       "website": "https://kauppahalli.tampere.fi/puodit/ravintolat/"
     },
+    "discounts": [
+      "student"
+    ],
     "info": [
+      "Alennukset: Opiskelija-alennus opiskelijakorttia näyttämällä",
       "BBQ-tyylistä: täytetyt uuniperunat, tacot, savuluukeitto"
     ],
     "status": "open",
@@ -3160,6 +3232,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-22"
@@ -3231,7 +3304,11 @@
     "links": {
       "website": "https://kauppahalli.tampere.fi/puodit/ravintolat/"
     },
+    "discounts": [
+      "student"
+    ],
     "info": [
+      "Alennukset: Opiskelija-alennus opiskelijakorttia näyttämällä",
       "Pieni nollahävikin sushitiski"
     ],
     "status": "open",
@@ -3310,6 +3387,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -3379,6 +3457,7 @@
     "links": {
       "website": "https://www.hakasenleipomo.fi"
     },
+    "discounts": [],
     "info": [
       "Suolaiset leivonnaiset ja piirakat",
       "Aukioloaika arvio"
@@ -3455,6 +3534,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "3 vaihtoehtoa päivittäin, yksi vegaaninen",
       "3 ruokalajin liikelounas"
@@ -3532,6 +3612,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-22"
@@ -3613,6 +3694,10 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [
+      "student",
+      "pensioner"
+    ],
     "info": [
       "Opiskelijat ja eläkeläiset −10 %",
       "Samassa osoitteessa toimi aiemmin Baglung Durbar"
@@ -3690,6 +3775,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Kolme lämmintä ruokaa, oman leipomon leipä"
     ],
@@ -3775,6 +3861,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-22"
@@ -3857,6 +3944,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Nepalilainen",
       "Yksi keskustan edullisimmista täysistä lounaista"
@@ -3938,6 +4026,7 @@
       "lunchListSource": "mall",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-22"
@@ -4010,6 +4099,7 @@
       "lunchListSource": "mall",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-22"
@@ -4082,6 +4172,7 @@
       "lunchListSource": "mall",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Napolilainen pizza"
     ],
@@ -4152,7 +4243,12 @@
       "lunchListSource": "mall",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [
+      "student",
+      "pensioner"
+    ],
     "info": [
+      "Alennukset: Opiskelijat ja eläkeläiset −10 % normaalihintaisista ruoista",
       "Hapanjuuripizza kahdella täytteellä"
     ],
     "status": "open",
@@ -4228,7 +4324,12 @@
       "lunchListSource": "mall",
       "lunchListCheckedAt": "2026-11-22"
     },
-    "info": [],
+    "discounts": [
+      "student"
+    ],
+    "info": [
+      "Alennukset: Opiskelijoille hanalimu veloituksetta pääruoan kanssa"
+    ],
     "status": "open",
     "verifiedAt": "2026-11-22"
   },
@@ -4303,6 +4404,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Miso-keitto, vihreä tee ja kahvi kuuluvat"
     ],
@@ -4380,6 +4482,7 @@
       "lunchListSource": "mall",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-22"
@@ -4449,7 +4552,11 @@
       "lunchListSource": "mall",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [
+      "student"
+    ],
     "info": [
+      "Alennukset: Opiskelijat −10 %",
       "Toast + salaatti 9,60 €"
     ],
     "status": "open",
@@ -4529,6 +4636,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Näköala Pyhäjärvelle",
       "Ryhmäbuffet 19 € (20+ hlö)",
@@ -4606,6 +4714,9 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [
+      "pensioner"
+    ],
     "info": [
       "Lounaalla sekä burger-annos että buffet",
       "Ei esteetön"
@@ -4677,6 +4788,7 @@
       "lunchListSource": "mall",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-22"
@@ -4749,6 +4861,7 @@
       "lunchListSource": "mall",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-22"
@@ -4817,6 +4930,7 @@
       "lunchListSource": "mall",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-22"
@@ -4894,7 +5008,9 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
+      "Alennukset: Lapsille omat hinnat",
       "Teppanyaki & sushi buffet",
       "Ryhmävaraukset puhelimitse"
     ],
@@ -4971,6 +5087,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
     ],
@@ -5041,7 +5158,12 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
-    "info": [],
+    "discounts": [
+      "kids"
+    ],
+    "info": [
+      "Alennukset: Alle 8-vuotiaat 2 € aikuisen seurassa"
+    ],
     "status": "open",
     "verifiedAt": "2026-11-25"
   },
@@ -5109,6 +5231,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-22"
@@ -5177,6 +5300,7 @@
     "links": {
       "website": "https://pyymaen.fi"
     },
+    "discounts": [],
     "info": [
       "Leipomokahvila: suolaiset leivonnaiset ja voileivät"
     ],
@@ -5239,6 +5363,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -5299,6 +5424,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -5367,6 +5493,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-22"
@@ -5430,6 +5557,7 @@
       "reasons": []
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Yli 100 pizzaa, vuodesta 1978",
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
@@ -5505,6 +5633,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-22"
@@ -5581,6 +5710,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Yleensä 3 pääruokaa, joista 2 vegaanisia"
     ],
@@ -5661,6 +5791,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-22"
@@ -5730,6 +5861,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Kaikki lounasannokset myös vegeversiona ilman lisähintaa",
       "Burgerit, friteerattu kana, riisikulhot"
@@ -5797,6 +5929,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Lauantailounas 16,90 €"
     ],
@@ -5868,7 +6001,12 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
-    "info": [],
+    "discounts": [
+      "kids"
+    ],
+    "info": [
+      "Alennukset: Lapset 1–5 v. 5 €, 6–10 v. 10 €"
+    ],
     "status": "open",
     "verifiedAt": "2026-11-25"
   },
@@ -5943,6 +6081,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Käsintehdyt nuudelit, wontonit, dumplingit"
     ],
@@ -6025,7 +6164,11 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [
+      "kids"
+    ],
     "info": [
+      "Alennukset: Lapset alle 10 v. 9 €",
       "Pohjois-intialainen buffet: kana, lammas, kala, 3 kasvisruokaa"
     ],
     "status": "open",
@@ -6100,6 +6243,7 @@
     "links": {
       "website": "https://aloharamentampere.com/"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-22"
@@ -6167,6 +6311,7 @@
       ]
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Keittolounas arkisin, sis. leivän ja veden; lounaskahvi 2 €",
       "Keitot usein vegaanisia"
@@ -6240,6 +6385,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Bánh mì",
       "Lounaslista vain kuvana"
@@ -6319,6 +6465,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Salaattipöytä täysin vegaaninen"
     ],
@@ -6393,6 +6540,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -6459,6 +6607,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -6525,6 +6674,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -6594,6 +6744,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -6655,6 +6806,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -6721,6 +6873,7 @@
       "reasons": []
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Suolaiset ja makeat vohvelit"
     ],
@@ -6803,6 +6956,7 @@
       "source": "Google"
     },
     "links": {},
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-22"
@@ -6866,6 +7020,7 @@
       ]
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
     ],
@@ -6953,6 +7108,11 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [
+      "student",
+      "pensioner",
+      "kids"
+    ],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-22"
@@ -7019,6 +7179,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -7086,6 +7247,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [
       "Scandic-hotellin ravintola"
     ],
@@ -7147,6 +7309,7 @@
       "source": "Google"
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
     ],
@@ -7217,6 +7380,7 @@
     "links": {
       "website": "https://pyymaen.fi"
     },
+    "discounts": [],
     "info": [
       "Leipomokahvila: suolaiset leivonnaiset ja voileivät"
     ],
@@ -7282,6 +7446,7 @@
     "links": {
       "website": "https://ravintolabianco.fi/"
     },
+    "discounts": [],
     "info": [
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
     ],
@@ -7354,6 +7519,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-22"
@@ -7440,6 +7606,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Lounaspalaverit 8–66 hengelle",
       "Kabinetit 8–70 hengelle"
@@ -7509,6 +7676,7 @@
       "source": "Google"
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
     ],
@@ -7581,6 +7749,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -7647,6 +7816,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Yli 8 hengen ryhmät sähköpostilla"
     ],
@@ -7716,6 +7886,7 @@
     "links": {
       "website": "https://galata.fi/"
     },
+    "discounts": [],
     "info": [
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
     ],
@@ -7783,6 +7954,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -7848,6 +8020,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -7916,7 +8089,11 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [
+      "student"
+    ],
     "info": [
+      "Alennukset: Opiskelijakortilla Klassikkoburgerateria 8,20 €",
       "Tiistaisin burgertiistai"
     ],
     "status": "open",
@@ -7983,6 +8160,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -8062,6 +8240,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -8129,6 +8308,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -8210,6 +8390,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Täynnä lounasaikaan"
     ],
@@ -8255,7 +8436,11 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [
+      "student"
+    ],
     "info": [
+      "Alennukset: Opiskelijat −15 %",
       "Sisältää kalakastiketta ja pähkinää",
       "Lounaspäivät epäselvät – tarkista"
     ],
@@ -8329,6 +8514,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Grillattu kana"
     ],
@@ -8398,6 +8584,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [
       "Elisan toimitalon ravintola"
     ],
@@ -8479,6 +8666,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Jäätelöbuffet"
     ],
@@ -8550,6 +8738,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Keskiviikkoisin burgeripäivä 17 €"
     ],
@@ -8612,6 +8801,7 @@
       "reasons": []
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
     ],
@@ -8685,6 +8875,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Arkilounaan ajat vahvistamatta"
     ],
@@ -8747,7 +8938,11 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [
+      "kids"
+    ],
     "info": [
+      "Alennukset: Lapset 0–2 v. maksutta, 3–14 v. 1 €/ikävuosi",
       "Viisi vaihtuvaa vaihtoehtoa päivittäin; businesslounas pöytiin"
     ],
     "status": "open",
@@ -8819,7 +9014,10 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
-    "info": [],
+    "discounts": [],
+    "info": [
+      "Alennukset: Lapsille omat hinnat"
+    ],
     "status": "open",
     "verifiedAt": "2026-11-25"
   },
@@ -8888,6 +9086,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Sushilounas / bentobox, hinta kysyttävä"
     ],
@@ -8961,6 +9160,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Yli 50 ruokaa, puolet lämpimiä"
     ],
@@ -9030,6 +9230,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -9096,6 +9297,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -9170,6 +9372,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-22"
@@ -9243,6 +9446,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Ei arkilounasta 30.11.–23.12. (joululounas 60 €)",
       "Kabinetit"
@@ -9320,6 +9524,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Pinza (roomalaistyylinen pizza)"
     ],
@@ -9389,6 +9594,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -9470,6 +9676,9 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [
+      "kids"
+    ],
     "info": [
       "Turkkilainen/itäinen Välimeri: meze, moussaka, falafel"
     ],
@@ -9547,7 +9756,13 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [
+      "student",
+      "pensioner",
+      "kids"
+    ],
     "info": [
+      "Alennukset: Lapset 1–10 v. 1 €/ikävuosi",
       "Kabinetit 10–50 hengelle"
     ],
     "status": "open",
@@ -9620,6 +9835,10 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [
+      "student",
+      "kids"
+    ],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-22"
@@ -9696,6 +9915,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Kokoustilat 10–100 hengelle"
     ],
@@ -9771,7 +9991,12 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
-    "info": [],
+    "discounts": [
+      "student"
+    ],
+    "info": [
+      "Alennukset: Opiskelijakortilla Klassikkoburgerateria 8,20 €"
+    ],
     "status": "open",
     "verifiedAt": "2026-11-22"
   },
@@ -9850,7 +10075,14 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
-    "info": [],
+    "discounts": [
+      "student",
+      "pensioner",
+      "kids"
+    ],
+    "info": [
+      "Alennukset: Eläkeläiset ja opiskelijat −10 % (12,40 €), lapset 1–12 v. 1 €/ikävuosi"
+    ],
     "status": "open",
     "verifiedAt": "2026-11-22"
   },
@@ -9926,6 +10158,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-22"
@@ -9995,6 +10228,7 @@
     "links": {
       "website": "https://ravintolavientiane.fi/"
     },
+    "discounts": [],
     "info": [
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
     ],
@@ -10065,6 +10299,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -10133,6 +10368,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -10209,6 +10445,9 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [
+      "student"
+    ],
     "info": [
       "8+ hengen ryhmät varaavat sähköpostilla",
       "Pöytää ei täydennetä klo 14.30 jälkeen",
@@ -10276,6 +10515,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -10348,6 +10588,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Libanonilainen: rullat, mezet, falafel"
     ],
@@ -10426,6 +10667,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-22"
@@ -10487,6 +10729,7 @@
       "reasons": []
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Lounaskahvila",
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
@@ -10557,6 +10800,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -10645,6 +10889,9 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [
+      "kids"
+    ],
     "info": [
       "Lounas joka päivä myös viikonloppuisin"
     ],
@@ -10707,6 +10954,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -10773,6 +11021,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [
       "Kaupan lounastiski"
     ],
@@ -10847,6 +11096,7 @@
       "reasons": []
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Suolaiset ja makeat vohvelit"
     ],
@@ -10915,6 +11165,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -10981,6 +11232,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -11051,7 +11303,12 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
-    "info": [],
+    "discounts": [
+      "pensioner"
+    ],
+    "info": [
+      "Alennukset: Eläkeläiset 11,00 € klo 12 alkaen (eläkeläiskortilla)"
+    ],
     "status": "open",
     "verifiedAt": "2026-11-22"
   },
@@ -11121,6 +11378,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -11198,6 +11456,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Lasten leikkipaikka"
     ],
@@ -11259,6 +11518,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -11327,6 +11587,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Henkilöstöravintola (Compass Group), avoin kaikille"
     ],
@@ -11394,6 +11655,7 @@
       "source": "Google"
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
     ],
@@ -11463,6 +11725,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -11539,6 +11802,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Radisson Blu Grand Hotel Tammer (= Bistro Tammer)",
       "Esteetön"
@@ -11611,6 +11875,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Kotiruoan lisäksi pizza- ja hotwings-buffet"
     ],
@@ -11692,6 +11957,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-22"
@@ -11758,6 +12024,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -11834,6 +12101,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Opiskelija- ja eläkeläisalennus ei koske lounasta",
       "Iso tehdashalli"
@@ -11903,6 +12171,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-22"
@@ -11976,6 +12245,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -12050,6 +12320,7 @@
     "links": {
       "website": "https://kahvilaruno.fi"
     },
+    "discounts": [],
     "info": [
       "Itse leivotut suolaiset piirakat ja täytetyt sämpylät"
     ],
@@ -12124,7 +12395,13 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [
+      "student",
+      "pensioner",
+      "kids"
+    ],
     "info": [
+      "Alennukset: Opiskelijat ja eläkeläiset −10 % lounaasta, lapset 1–4 v. 1 €/ikävuosi",
       "Useita linjastoja + grilli",
       "Saattaa nykyään olla Linkosuon MIN Maku"
     ],
@@ -12196,6 +12473,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Tanskalaiset voileivät (smørrebrød)",
       "Lounaslista vanhentunut – tarkista"
@@ -12260,6 +12538,7 @@
       "reasons": []
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Lounas: salaattia, uuniperunaa, munakasta ja päivän keitto",
       "Lounasaika arvio"
@@ -12330,6 +12609,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Vanhat veturitallit",
       "Esteetön"
@@ -12402,6 +12682,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -12478,7 +12759,12 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
-    "info": [],
+    "discounts": [
+      "kids"
+    ],
+    "info": [
+      "Alennukset: Lapset alle 10 v. 9,00 €"
+    ],
     "status": "open",
     "verifiedAt": "2026-11-22"
   },
@@ -12547,6 +12833,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Solo Sokos Hotel Tornin ylin kerros – näköala"
     ],
@@ -12619,7 +12906,12 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
-    "info": [],
+    "discounts": [
+      "pensioner"
+    ],
+    "info": [
+      "Alennukset: Eläkeläiset 11,00 € klo 12 alkaen (eläkeläiskortilla)"
+    ],
     "status": "open",
     "verifiedAt": "2026-11-22"
   },
@@ -12688,6 +12980,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-22"
@@ -12757,6 +13050,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -12791,6 +13085,7 @@
       "source": "Google"
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Aukioloajat tarkistamatta",
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
@@ -12860,6 +13155,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -12932,6 +13228,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-22"
@@ -12999,6 +13296,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -13066,7 +13364,12 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
-    "info": [],
+    "discounts": [
+      "student"
+    ],
+    "info": [
+      "Alennukset: Opiskelijaravintola – opiskelijahinta opiskelijakortilla"
+    ],
     "status": "open",
     "verifiedAt": "2026-11-25"
   },
@@ -13141,6 +13444,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Tiilinen tehdasrakennus, koskinäkymä"
     ],
@@ -13222,6 +13526,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Tuorepasta ja salaatit",
       "Ei pöytävarauksia lounaalle – jonoa"
@@ -13291,6 +13596,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -13357,6 +13663,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -13434,6 +13741,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -13500,6 +13808,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -13564,6 +13873,7 @@
       "reasons": []
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Pääkirjasto Metson lounaskahvila, lounaspöytä arkisin",
       "Keittolounas 8,80 €"
@@ -13629,6 +13939,7 @@
     "links": {
       "website": "https://pyymaen.fi"
     },
+    "discounts": [],
     "info": [
       "Leipomokahvila: suolaiset leivonnaiset ja voileivät",
       "Aukioloaika arvio"
@@ -13700,6 +14011,7 @@
     "links": {
       "website": "https://www.arnolds.fi"
     },
+    "discounts": [],
     "info": [
       "Bagelit, salaatit ja toastit"
     ],
@@ -13762,6 +14074,7 @@
       "reasons": []
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
     ],
@@ -13834,7 +14147,11 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [
+      "student"
+    ],
     "info": [
+      "Alennukset: Hinnat järjestyksessä: opiskelija (Kela) / henkilökunta / ulkopuoliset",
       "Yliopiston ravintola"
     ],
     "status": "open",
@@ -13911,6 +14228,10 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [
+      "student",
+      "pensioner"
+    ],
     "info": [
       "Kabinetit 8–14 hengelle",
       "Ennakkoon tilattu à la carte −20 %"
@@ -13932,7 +14253,8 @@
     ],
     "format": "buffet",
     "price": {
-      "note": "Kela-opiskelijahinta, muiden hinta ei julki"
+      "note": "Kela-opiskelijahinta, muiden hinta ei julki",
+      "student": 3.1
     },
     "priceVerified": false,
     "includes": [],
@@ -13984,7 +14306,11 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [
+      "student"
+    ],
     "info": [
+      "Alennukset: Kela-tuettu opiskelijahinta 3,10 € opiskelijakortilla (korkeakouluopiskelijat); henkilökunta 7,35 €",
       "Yliopiston ravintola"
     ],
     "status": "open",
@@ -14062,6 +14388,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Nepalilainen",
       "Suljettu tiistaisin"
@@ -14135,7 +14462,11 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [
+      "kids"
+    ],
     "info": [
+      "Alennukset: Lapset 1–13 v. 1 €/ikävuosi",
       "Nuudelikeittopiste"
     ],
     "status": "open",
@@ -14204,6 +14535,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -14270,6 +14602,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-22"
@@ -14339,7 +14672,13 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [
+      "student",
+      "pensioner",
+      "kids"
+    ],
     "info": [
+      "Alennukset: Opiskelijat −10 %, eläkeläishinta klo 13–15, lapset 1–12 v. 1 €/ikävuosi",
       "Perjantain aukiolo epäselvä"
     ],
     "status": "verify",
@@ -14406,6 +14745,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -14476,6 +14816,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -14537,6 +14878,7 @@
       "reasons": []
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Lounaskahvila, salaatteja",
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
@@ -14616,6 +14958,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-22"
@@ -14682,6 +15025,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -14748,6 +15092,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -14815,6 +15160,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -14902,6 +15248,9 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [
+      "kids"
+    ],
     "info": [
       "Isommat ryhmät sopimuksen mukaan",
       "Suljettu 6.12. ja 21.–28.12.2026"
@@ -14981,6 +15330,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Buffet koko päivän",
       "Noin puolet kasvipohjaista",
@@ -15050,6 +15400,7 @@
       "source": "Google"
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
     ],
@@ -15118,6 +15469,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-22"
@@ -15179,6 +15531,7 @@
       "source": "Google"
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Avoinna vain lounasaikaan",
       "Samat tekijät kuin Whatever"
@@ -15251,6 +15604,7 @@
       "source": "Google"
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
     ],
@@ -15328,6 +15682,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Lauantaina buffet 12–16.30",
       "Kabinetit 12 ja 30 hengelle"
@@ -15399,6 +15754,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -15468,6 +15824,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -15534,7 +15891,12 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
-    "info": [],
+    "discounts": [
+      "kids"
+    ],
+    "info": [
+      "Alennukset: Lapset 4–7 v. 6,90 €, 8–12 v. 9,90 €, alle 3 v. maksutta"
+    ],
     "status": "open",
     "verifiedAt": "2026-11-25"
   },
@@ -15601,7 +15963,14 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
-    "info": [],
+    "discounts": [
+      "student",
+      "pensioner",
+      "kids"
+    ],
+    "info": [
+      "Alennukset: Opiskelijat ja eläkeläiset −10 % lounasbuffetista (voimassa 31.12.2026 asti); lapset 4–7 v. 6,90 €, 8–12 v. 9,90 €, alle 3 v. maksutta"
+    ],
     "status": "open",
     "verifiedAt": "2026-11-25"
   },
@@ -15666,6 +16035,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -15733,6 +16103,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -15803,6 +16174,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-22"
@@ -15847,6 +16219,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -15907,6 +16280,7 @@
       "reasons": []
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Yliopiston päärakennus; salaatit ja suolaiset piirakat",
       "Aukioloaika arvio"
@@ -15977,6 +16351,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-22"
@@ -16056,6 +16431,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [
       "Palvelukodin ravintola – lounas avoin kaikille"
     ],
@@ -16132,7 +16508,14 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-22"
     },
-    "info": [],
+    "discounts": [
+      "student",
+      "pensioner",
+      "kids"
+    ],
+    "info": [
+      "Alennukset: Opiskelijat ja eläkeläiset −10 % lounaasta, lapset 1–4 v. 1 €/ikävuosi"
+    ],
     "status": "open",
     "verifiedAt": "2026-11-22"
   },
@@ -16211,7 +16594,14 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
-    "info": [],
+    "discounts": [
+      "student",
+      "pensioner",
+      "kids"
+    ],
+    "info": [
+      "Alennukset: Eläkeläishinta klo 13–15"
+    ],
     "status": "open",
     "verifiedAt": "2026-11-22"
   },
@@ -16278,6 +16668,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [
       "Palvelukodin ravintola – lounas avoin kaikille"
     ],
@@ -16345,6 +16736,7 @@
       "source": "Google"
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
     ],
@@ -16415,6 +16807,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -16485,6 +16878,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -16551,6 +16945,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -16627,6 +17022,7 @@
       "reasons": []
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Keittolounas joka päivä, myös viikonloppuisin",
       "Ruokaisat salaatit tilauksesta"
@@ -16691,6 +17087,7 @@
       "source": "Google"
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Ramen",
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
@@ -16760,6 +17157,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-22"
@@ -16824,6 +17222,7 @@
       "reasons": []
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Arkisin kotiruokalounas, joka päivä aamiaisbuffet",
       "Lounasaika arvio"
@@ -16899,6 +17298,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-22"
@@ -16972,6 +17372,9 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [
+      "pensioner"
+    ],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-22"
@@ -17040,6 +17443,7 @@
     "links": {
       "website": "https://mardin.fi/"
     },
+    "discounts": [],
     "info": [
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
     ],
@@ -17110,6 +17514,7 @@
     "links": {
       "website": "https://www.hakasenleipomo.fi"
     },
+    "discounts": [],
     "info": [
       "Leipomokahvila: suolaista ja makeaa"
     ],
@@ -17192,6 +17597,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Malesialainen"
     ],
@@ -17266,6 +17672,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Saksalainen: currywurst, leikkeet, spätzle"
     ],
@@ -17343,6 +17750,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Malesialainen"
     ],
@@ -17420,6 +17828,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-22"
@@ -17489,6 +17898,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-22"
@@ -17559,6 +17969,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -17626,6 +18037,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -17693,6 +18105,7 @@
       "reasons": []
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Kahvila, bistro ja herkkupuoti"
     ],
@@ -17781,6 +18194,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Tampereen vanhin vegaaniravintola"
     ],
@@ -17857,6 +18271,9 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [
+      "kids"
+    ],
     "info": [
       "Museo suljettu kesään 2027 asti – tarkista onko kahvila auki"
     ],
@@ -17925,6 +18342,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -17999,6 +18417,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-22"
@@ -18066,6 +18485,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -18085,7 +18505,7 @@
     "format": "buffet",
     "price": {
       "lunch": 13.5,
-      "pensioner": 11.5,
+      "pensioner": 12,
       "note": "Keitto + salaatti 12 €, opiskelijat −10 %"
     },
     "priceVerified": false,
@@ -18136,7 +18556,13 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [
+      "student",
+      "pensioner",
+      "kids"
+    ],
     "info": [
+      "Alennukset: Eläkeläiskortilla 12,00 € (norm. 13,70 €), opiskelijat −10 %, lapset 4–12 v. 1 €/ikävuosi",
       "Perjantaisin teemapäivät"
     ],
     "status": "open",
@@ -18210,6 +18636,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-22"
@@ -18266,6 +18693,7 @@
     "links": {
       "website": "https://bistrovilja.fi"
     },
+    "discounts": [],
     "info": [
       "Vaihtuva lounas ti–pe"
     ],
@@ -18341,6 +18769,7 @@
       "reasons": []
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Palvelukeskuksen ravintola – lounas avoin kaikille",
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
@@ -18410,6 +18839,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -18444,6 +18874,7 @@
     "links": {
       "website": "https://coussicca.com"
     },
+    "discounts": [],
     "info": [
       "Arkilounastarjoukset 10,90–12,50 €",
       "Lounasaika ei tiedossa"
@@ -18515,6 +18946,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -18576,6 +19008,7 @@
       "reasons": []
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Lohikeitto ja piirakat"
     ],
@@ -18657,6 +19090,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -18736,6 +19170,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-22"
@@ -18769,6 +19204,7 @@
     "links": {
       "website": "https://sarkanniemi.fi/fi/ravintolanasinneula"
     },
+    "discounts": [],
     "info": [
       "Pyörivä näköalaravintola 124 m korkeudessa",
       "Lounas: katso ravintolan lounassivu",
@@ -18838,6 +19274,7 @@
     "links": {
       "website": "https://pahisgrilli.fi"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -18899,6 +19336,7 @@
       "reasons": []
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Palvelukeskuksen ravintola – lounas avoin kaikille",
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
@@ -18970,6 +19408,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-22"
@@ -19049,6 +19488,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [
       "Tampereen kaupunkilähetyksen lounaskahvila"
     ],
@@ -19120,6 +19560,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [
       "Muuttanut Iidesrantaan"
     ],
@@ -19183,6 +19624,7 @@
       "reasons": []
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
     ],
@@ -19260,6 +19702,7 @@
     "links": {
       "website": "https://pienipanda.fi"
     },
+    "discounts": [],
     "info": [
       "Buffet joka päivä"
     ],
@@ -19334,6 +19777,7 @@
       "reasons": []
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Munkkien lisäksi suolaiset piirakat, leivät ja toastit"
     ],
@@ -19396,6 +19840,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -19466,7 +19911,11 @@
     "links": {
       "website": "https://yukihouse.fi/tampere/"
     },
+    "discounts": [
+      "student"
+    ],
     "info": [
+      "Alennukset: Opiskelijat −10 %",
       "Bento + salaattibuffet, kahvi ja jälkiruoka",
       "Lounasaika arvio – tarkista"
     ],
@@ -19539,6 +19988,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -19611,7 +20061,13 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [
+      "student",
+      "pensioner",
+      "kids"
+    ],
     "info": [
+      "Alennukset: Opiskelijat ja eläkeläiset −1 €, lasten annos −50 %",
       "Muuttanut Laukontorilta Sammonkadulle"
     ],
     "status": "open",
@@ -19646,7 +20102,12 @@
     "links": {
       "website": "https://classicpizza.fi"
     },
+    "discounts": [
+      "student",
+      "pensioner"
+    ],
     "info": [
+      "Alennukset: Opiskelijat ja eläkeläiset −10 % kaikista ruoista",
       "Lounaspizza 14 € (ketjun tarjous)",
       "Aukioloajat vaihtelevat kausittain",
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
@@ -19721,6 +20182,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-22"
     },
+    "discounts": [],
     "info": [
       "Moderni Lähi-itä, suomalainen liha"
     ],
@@ -19793,6 +20255,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -19858,7 +20321,12 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-22"
     },
-    "info": [],
+    "discounts": [
+      "student"
+    ],
+    "info": [
+      "Alennukset: Opiskelijakortilla −10 %"
+    ],
     "status": "open",
     "verifiedAt": "2026-11-22"
   },
@@ -19919,6 +20387,7 @@
       "reasons": []
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
     ],
@@ -19972,6 +20441,7 @@
     "links": {
       "website": "https://evin.fi"
     },
+    "discounts": [],
     "info": [
       "Auki lounasaikaan, lounastarjousta ei vahvistettu",
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
@@ -20042,6 +20512,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -20061,7 +20532,9 @@
     "format": "buffet",
     "price": {
       "lunch": 13.7,
-      "note": "Salaattilounas 12,20 €"
+      "note": "Salaattilounas 12,20 €",
+      "student": 12.2,
+      "pensioner": 12.2
     },
     "priceVerified": false,
     "includes": [],
@@ -20118,7 +20591,14 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
-    "info": [],
+    "discounts": [
+      "student",
+      "pensioner",
+      "kids"
+    ],
+    "info": [
+      "Alennukset: Eläkeläiset ja opiskelijat 12,20 € (−10 %), lapset 1–12 v. 1 €/ikävuosi"
+    ],
     "status": "open",
     "verifiedAt": "2026-11-25"
   },
@@ -20187,6 +20667,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -20250,6 +20731,7 @@
     "links": {
       "website": "https://nupelda.fi"
     },
+    "discounts": [],
     "info": [
       "Auki lounasaikaan, lounastarjousta ei vahvistettu",
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
@@ -20319,6 +20801,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -20382,7 +20865,11 @@
     "links": {
       "website": "https://helmisimpukka.fi"
     },
+    "discounts": [
+      "kids"
+    ],
     "info": [
+      "Alennukset: Alle 12-vuotiaat 1 €/ikävuosi",
       "St1-aseman lounasravintola, itse tehty lounas",
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
     ],
@@ -20447,6 +20934,7 @@
     "links": {
       "website": "https://www.konditoriamari.fi"
     },
+    "discounts": [],
     "info": [
       "Täytetyt patongit, salaatit, liharullat ja peremetz-lihapiirakat – kaikki tehdään itse",
       "Auki arkisin, kunnes hyllyt tyhjenevät"
@@ -20523,6 +21011,7 @@
       "reasons": []
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Palvelukeskuksen ravintola – lounas avoin kaikille",
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
@@ -20559,6 +21048,7 @@
     "links": {
       "website": "https://vgwok.fi"
     },
+    "discounts": [],
     "info": [
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
     ],
@@ -20633,6 +21123,11 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [
+      "student",
+      "pensioner",
+      "kids"
+    ],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -20693,6 +21188,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -20762,6 +21258,9 @@
     "links": {
       "website": "https://noodlelab.fi"
     },
+    "discounts": [
+      "kids"
+    ],
     "info": [
       "Lapset 2–12 v. 1 €/ikävuosi",
       "Lounasaika arvio – tarkista"
@@ -20833,7 +21332,12 @@
     "links": {
       "website": "https://juvenes.fi/"
     },
-    "info": [],
+    "discounts": [
+      "student"
+    ],
+    "info": [
+      "Alennukset: Opiskelijaravintola – opiskelijahinta opiskelijakortilla"
+    ],
     "status": "open",
     "verifiedAt": "2026-11-22"
   },
@@ -20890,6 +21394,7 @@
       "reasons": []
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Ei lounasta torstaisin"
     ],
@@ -20921,6 +21426,7 @@
       "reasons": []
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Aukioloajat ei tiedossa",
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
@@ -20994,7 +21500,14 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
-    "info": [],
+    "discounts": [
+      "student",
+      "pensioner",
+      "kids"
+    ],
+    "info": [
+      "Alennukset: Opiskelijat ja eläkeläiset −10 % lounaasta, lapset 1–4 v. 1 €/ikävuosi"
+    ],
     "status": "open",
     "verifiedAt": "2026-11-25"
   },
@@ -21012,7 +21525,11 @@
       "buffet"
     ],
     "format": "buffet",
-    "price": {},
+    "price": {
+      "student": 10,
+      "pensioner": 10,
+      "lunch": 11.5
+    },
     "priceVerified": false,
     "includes": [],
     "lunchHours": {
@@ -21058,7 +21575,13 @@
     "links": {
       "website": "https://eväsravintola.fi"
     },
+    "discounts": [
+      "student",
+      "pensioner",
+      "kids"
+    ],
     "info": [
+      "Alennukset: Eläkeläiset ja opiskelijat 10,00 € (norm. 11,50 €), lapset 1–12 v. 1 €/ikävuosi",
       "Lounaspöydässä pizzaa ja kotiruokaa, arkisin myös intialainen buffet"
     ],
     "status": "open",
@@ -21127,7 +21650,13 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-25"
     },
-    "info": [],
+    "discounts": [
+      "student",
+      "pensioner"
+    ],
+    "info": [
+      "Alennukset: Eläkeläiset ja opiskelijat −10 %, lapsille omat hinnat"
+    ],
     "status": "open",
     "verifiedAt": "2026-11-25"
   },
@@ -21200,7 +21729,11 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [
+      "student"
+    ],
     "info": [
+      "Alennukset: Kela-tuettu opiskelijalounas opiskelijakortilla",
       "TAMKin pääkampus; opiskelijahinta Kela-tuella"
     ],
     "status": "open",
@@ -21252,6 +21785,7 @@
     "links": {
       "website": "https://ohanarestaurants.com/cafe-pispala"
     },
+    "discounts": [],
     "info": [
       "Viikoittain vaihtuva lounas ke–pe, lista Facebookissa",
       "Lounasaika arvio"
@@ -21316,6 +21850,7 @@
       "reasons": []
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Kevytlounas ja suolaiset piirakat, take away kilohinnalla"
     ],
@@ -21380,6 +21915,7 @@
     "links": {
       "website": "https://www.hakasenleipomo.fi"
     },
+    "discounts": [],
     "info": [
       "Leipomon oma kahvila-myymälä",
       "Aukioloaika arvio"
@@ -21446,6 +21982,7 @@
       "reasons": []
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Bistro-annokset ja salaatit koko aukioloajan",
       "Pikante Lunch 13 €"
@@ -21516,7 +22053,11 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [
+      "student"
+    ],
     "info": [
+      "Alennukset: Kelan tukema opiskelijalounas",
       "Ent. Finn-Medin ravintola, Kaupin kampus"
     ],
     "status": "open",
@@ -21585,6 +22126,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [
       "Lounas, keitto & salaatti sekä delibuffet"
     ],
@@ -21650,6 +22192,7 @@
     "links": {
       "website": "https://www.pirha.fi"
     },
+    "discounts": [],
     "info": [
       "Keskussairaalan ravintola",
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
@@ -21720,6 +22263,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -21788,6 +22332,7 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -21849,6 +22394,7 @@
       "reasons": []
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Auki lounasaikaan, lounastarjousta ei vahvistettu",
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
@@ -21931,6 +22477,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -21994,6 +22541,7 @@
       ]
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
     ],
@@ -22071,6 +22619,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -22138,6 +22687,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -22209,7 +22759,11 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [
+      "student"
+    ],
     "info": [
+      "Alennukset: Kela-tuettu opiskelijahinta 3,10 € opiskelijakortilla (korkeakouluopiskelijat)",
       "Kaupin kampus, TAYSin vieressä"
     ],
     "status": "open",
@@ -22276,6 +22830,7 @@
     "links": {
       "website": "https://jaahovi.fi"
     },
+    "discounts": [],
     "info": [
       "Menu vaihtuu viikoittain"
     ],
@@ -22348,6 +22903,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -22409,6 +22965,7 @@
       "reasons": []
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Palvelukeskuksen ravintola – lounas avoin kaikille",
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
@@ -22482,6 +23039,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -22546,6 +23104,7 @@
     "links": {
       "website": "https://www.abcasemat.fi"
     },
+    "discounts": [],
     "info": [
       "Liikenneaseman lounasbuffet",
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
@@ -22612,6 +23171,7 @@
     "links": {
       "website": "https://rozerin.fi"
     },
+    "discounts": [],
     "info": [
       "Auki lounasaikaan, lounastarjousta ei vahvistettu",
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
@@ -22682,6 +23242,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -22752,6 +23313,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -22819,6 +23381,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -22885,6 +23448,7 @@
       "reasons": []
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Kahvila: voileivät"
     ],
@@ -22917,6 +23481,7 @@
       "reasons": []
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Lounas arkisin, brunssi viikonloppuisin",
       "Lounasaika ei tiedossa"
@@ -22983,6 +23548,7 @@
     "links": {
       "website": "https://lenniengrilli.com"
     },
+    "discounts": [],
     "info": [
       "Auki lounasaikaan, lounastarjousta ei vahvistettu",
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
@@ -23047,6 +23613,7 @@
       "reasons": []
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Auki lounasaikaan, lounastarjousta ei vahvistettu",
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
@@ -23113,6 +23680,7 @@
       ]
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Lounaskahvila: vaihtuvat keitot, myös mukaan",
       "Lounasaika arvio"
@@ -23179,7 +23747,11 @@
     "links": {
       "website": "https://shellhelmisimpukka.fi"
     },
+    "discounts": [
+      "kids"
+    ],
     "info": [
+      "Alennukset: Alle 12-vuotiaat 1 €/ikävuosi",
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
     ],
     "status": "verify",
@@ -23244,6 +23816,7 @@
     "links": {
       "website": "https://hallilanpizzeria.fi"
     },
+    "discounts": [],
     "info": [
       "Auki lounasaikaan, lounastarjousta ei vahvistettu",
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
@@ -23310,6 +23883,7 @@
     "links": {
       "website": "https://kahvilaepila.com"
     },
+    "discounts": [],
     "info": [
       "Itse tehtyä kotiruokaa",
       "Lounasaika arvio"
@@ -23378,7 +23952,12 @@
     "links": {
       "website": "https://huilipiste.fi/ravintola/huili-teiskontie"
     },
-    "info": [],
+    "discounts": [
+      "kids"
+    ],
+    "info": [
+      "Alennukset: Lapset 3–12 v. 7,90 €, alle 3 v. maksutta"
+    ],
     "status": "open",
     "verifiedAt": "2026-11-25"
   },
@@ -23445,6 +24024,7 @@
       "reasons": []
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Palvelukeskuksen ravintola – lounas avoin kaikille",
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
@@ -23512,6 +24092,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -23580,7 +24161,12 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
-    "info": [],
+    "discounts": [
+      "pensioner"
+    ],
+    "info": [
+      "Alennukset: Eläkeläisetu eläkeläiskorttia näyttämällä"
+    ],
     "status": "open",
     "verifiedAt": "2026-11-25"
   },
@@ -23659,6 +24245,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -23724,6 +24311,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -23795,6 +24383,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -23866,7 +24455,14 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
-    "info": [],
+    "discounts": [
+      "student",
+      "pensioner",
+      "kids"
+    ],
+    "info": [
+      "Alennukset: Opiskelijat ja eläkeläiset −10 %, lapset 1–12 v. 1 €/ikävuosi"
+    ],
     "status": "open",
     "verifiedAt": "2026-11-25"
   },
@@ -23934,6 +24530,7 @@
     "links": {
       "website": "https://bollywoodspice.fi"
     },
+    "discounts": [],
     "info": [
       "Lounasaika arvio – tarkista"
     ],
@@ -24003,6 +24600,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -24064,6 +24662,7 @@
       "reasons": []
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Lounaskahvila ja konditoria",
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
@@ -24134,6 +24733,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -24200,7 +24800,12 @@
     "links": {
       "website": "https://panchovilla.fi/ravintolat/tampere-kaukajarvi"
     },
-    "info": [],
+    "discounts": [
+      "pensioner"
+    ],
+    "info": [
+      "Alennukset: Eläkeläiset −10 %"
+    ],
     "status": "open",
     "verifiedAt": "2026-11-25"
   },
@@ -24270,7 +24875,12 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
-    "info": [],
+    "discounts": [
+      "kids"
+    ],
+    "info": [
+      "Alennukset: Lapset 4–7 v. 6,90 €, 8–12 v. 9,90 €, alle 3 v. maksutta"
+    ],
     "status": "open",
     "verifiedAt": "2026-11-25"
   },
@@ -24340,6 +24950,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -24359,7 +24970,9 @@
     "format": "buffet",
     "price": {
       "lunch": 12.5,
-      "soup": 10.5
+      "soup": 10.5,
+      "student": 10.5,
+      "pensioner": 10.5
     },
     "priceVerified": true,
     "includes": [],
@@ -24410,7 +25023,13 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
-    "info": [],
+    "discounts": [
+      "student",
+      "pensioner"
+    ],
+    "info": [
+      "Alennukset: Opiskelija- ja eläkeläislounas 10,50 €"
+    ],
     "status": "open",
     "verifiedAt": "2026-11-25"
   },
@@ -24486,6 +25105,10 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [
+      "student",
+      "pensioner"
+    ],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -24549,6 +25172,7 @@
     "links": {
       "website": "https://ravintoladeluxe.fi"
     },
+    "discounts": [],
     "info": [
       "Auki lounasaikaan, lounastarjousta ei vahvistettu",
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
@@ -24616,6 +25240,7 @@
       ]
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
     ],
@@ -24684,6 +25309,7 @@
     "links": {
       "website": "https://sointusenioripalvelut.fi"
     },
+    "discounts": [],
     "info": [
       "Senioripalvelujen ravintola – avoin kaikille",
       "Lounasaika arvio"
@@ -24748,6 +25374,7 @@
       "reasons": []
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Auki lounasaikaan, lounastarjousta ei vahvistettu",
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
@@ -24821,6 +25448,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -24891,6 +25519,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [
       "Lounaaseen kuuluu salaattipöytä, kahvi tai mehu ja jälkiruoka"
     ],
@@ -24969,6 +25598,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -25030,6 +25660,7 @@
       "reasons": []
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
     ],
@@ -25101,6 +25732,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -25161,6 +25793,7 @@
       "reasons": []
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Leipomokahvila: suolaiset piirakat ja täytetyt sämpylät"
     ],
@@ -25230,6 +25863,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -25297,6 +25931,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -25370,7 +26005,12 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
-    "info": [],
+    "discounts": [
+      "student"
+    ],
+    "info": [
+      "Alennukset: Opiskelijakortilla Klassikkoburgerateria 8,20 €"
+    ],
     "status": "open",
     "verifiedAt": "2026-11-25"
   },
@@ -25451,6 +26091,7 @@
     "links": {
       "website": "https://www.kauppakeskusduo.fi"
     },
+    "discounts": [],
     "info": [
       "Buffet koko päivän: sushia, wokkia, keittoja"
     ],
@@ -25529,6 +26170,9 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [
+      "kids"
+    ],
     "info": [
       "Kaikille sama hinta, alle 8-v. 2 €"
     ],
@@ -25611,6 +26255,7 @@
     "links": {
       "website": "https://gateofindia.fi"
     },
+    "discounts": [],
     "info": [
       "Viikonloppuna thali-lounas 13,50 €"
     ],
@@ -25688,6 +26333,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -25705,7 +26351,9 @@
       "buffet"
     ],
     "format": "buffet",
-    "price": {},
+    "price": {
+      "student": 3.1
+    },
     "priceVerified": false,
     "includes": [],
     "lunchHours": {
@@ -25755,7 +26403,11 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [
+      "student"
+    ],
     "info": [
+      "Alennukset: Kela-tuettu opiskelijahinta 3,10 € opiskelijakortilla (korkeakouluopiskelijat)",
       "Hervannan kampus; opiskelijahinta 3,10 €"
     ],
     "status": "open",
@@ -25820,6 +26472,7 @@
     "links": {
       "website": "https://soframravintola.fi"
     },
+    "discounts": [],
     "info": [
       "Auki lounasaikaan, lounastarjousta ei vahvistettu",
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
@@ -25840,7 +26493,10 @@
       "buffet"
     ],
     "format": "buffet",
-    "price": {},
+    "price": {
+      "student": 3.1,
+      "lunch": 9.5
+    },
     "priceVerified": false,
     "includes": [],
     "lunchHours": {
@@ -25890,7 +26546,11 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [
+      "student"
+    ],
     "info": [
+      "Alennukset: Kela-tuettu opiskelijahinta 3,10 € opiskelijakortilla (korkeakouluopiskelijat); henkilökunta 6,62 €, vieras 9,50 €",
       "Hervannan kampus, Kampusareena"
     ],
     "status": "open",
@@ -25956,6 +26616,7 @@
     "links": {
       "website": "https://vgwok.fi"
     },
+    "discounts": [],
     "info": [
       "Kampusareenan wok-tiski"
     ],
@@ -26029,7 +26690,11 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [
+      "student"
+    ],
     "info": [
+      "Alennukset: Kela-tuettu opiskelijahinta 3,10 € opiskelijakortilla (korkeakouluopiskelijat)",
       "Hervannan kampus, Konetalo"
     ],
     "status": "open",
@@ -26095,6 +26760,7 @@
       ]
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
     ],
@@ -26167,7 +26833,13 @@
       "lunchListSource": "own",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [
+      "student",
+      "pensioner",
+      "kids"
+    ],
     "info": [
+      "Alennukset: Opiskelijat ja eläkeläiset −10 % lounaasta, lapset 1–4 v. 1 €/ikävuosi",
       "Hermia, Hervanta"
     ],
     "status": "open",
@@ -26235,6 +26907,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -26299,7 +26972,12 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
-    "info": [],
+    "discounts": [
+      "student"
+    ],
+    "info": [
+      "Alennukset: Opiskelijakortilla Klassikkoburgerateria 8,20 €"
+    ],
     "status": "open",
     "verifiedAt": "2026-11-25"
   },
@@ -26360,6 +27038,7 @@
       "reasons": []
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Auki lounasaikaan, lounastarjousta ei vahvistettu",
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
@@ -26433,7 +27112,14 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
-    "info": [],
+    "discounts": [
+      "student",
+      "pensioner",
+      "kids"
+    ],
+    "info": [
+      "Alennukset: Opiskelijat ja eläkeläiset −10 % lounaasta, lapset 1–4 v. 1 €/ikävuosi"
+    ],
     "status": "open",
     "verifiedAt": "2026-11-25"
   },
@@ -26493,6 +27179,7 @@
       "reasons": []
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
     ],
@@ -26556,6 +27243,7 @@
       "reasons": []
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
     ],
@@ -26625,7 +27313,12 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
-    "info": [],
+    "discounts": [
+      "pensioner"
+    ],
+    "info": [
+      "Alennukset: Eläkeläiset −10 % lounaan normaalihinnasta"
+    ],
     "status": "open",
     "verifiedAt": "2026-11-25"
   },
@@ -26694,6 +27387,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -26766,6 +27460,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -26823,6 +27518,7 @@
     "links": {
       "website": "https://heval.fi"
     },
+    "discounts": [],
     "info": [
       "Lounastarjous",
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
@@ -26893,6 +27589,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -26956,6 +27653,7 @@
     "links": {
       "website": "https://tesomangrilli14.fi"
     },
+    "discounts": [],
     "info": [
       "Auki lounasaikaan, lounastarjousta ei vahvistettu",
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
@@ -27026,6 +27724,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -27096,6 +27795,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -27156,6 +27856,7 @@
       "reasons": []
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Leipomokahvila",
       "Tarjonta vahvistamatta – tarkista"
@@ -27219,6 +27920,7 @@
       "reasons": []
     },
     "links": {},
+    "discounts": [],
     "info": [
       "Auki lounasaikaan, lounastarjousta ei vahvistettu",
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
@@ -27291,6 +27993,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [
       "Henkilöstöravintola, avoin kaikille"
     ],
@@ -27355,6 +28058,7 @@
     "links": {
       "website": "https://pizzeriatasanne.fi"
     },
+    "discounts": [],
     "info": [
       "Lounastiedot vahvistamatta – tarkista ennen lähtöä"
     ],
@@ -27424,6 +28128,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"
@@ -27491,7 +28196,12 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
-    "info": [],
+    "discounts": [
+      "kids"
+    ],
+    "info": [
+      "Alennukset: Lapset 4–7 v. 6,90 €, 8–12 v. 9,90 €, alle 3 v. maksutta"
+    ],
     "status": "open",
     "verifiedAt": "2026-11-25"
   },
@@ -27561,6 +28271,7 @@
       "lunchListSource": "aggregator",
       "lunchListCheckedAt": "2026-11-25"
     },
+    "discounts": [],
     "info": [],
     "status": "open",
     "verifiedAt": "2026-11-25"

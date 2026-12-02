@@ -49,6 +49,8 @@ export const fi = {
     sort: { distance: 'Lähin', price: 'Halvin', rating: 'Parhaat arviot', name: 'Aakkoset', stale: 'Käyty kauan sitten' },
     favouritesOnly: 'Vain suosikit ♥',
     showHidden: 'Näytä piilottamasi paikat',
+    discounts: { student: 'Opiskelija-alennus', pensioner: 'Eläkeläisalennus', kids: 'Lasten alennus' },
+    discountHint: 'Vain paikat, joiden alennuksesta on tietoa – noin joka viides paikka. Moni muukin antaa alennuksen kysyttäessä.',
     sortLabel: 'Järjestys',
   },
   visits: {

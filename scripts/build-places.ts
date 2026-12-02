@@ -10,6 +10,7 @@ import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { places as source, type SourcePlace } from '../data/places.source';
+import { discountKinds, discounts } from '../data/discounts';
 import { CLUSTERS, ORIGIN, type ClusterId } from '../src/data/categories';
 import { parseHours } from '../src/domain/openingHours';
 import type { Place } from '../src/domain/schema';
@@ -71,6 +72,18 @@ function resolveLinks(s: SourcePlace): Place['links'] {
   return links;
 }
 
+/** Price with the student / pensioner prices from data/discounts.ts (newer, so they win) and a normal price if missing. */
+function withDiscountPrices(s: SourcePlace): Place['price'] {
+  const price = { ...(s.price ?? {}) };
+  const d = discounts[s.id];
+  if (!d) return price;
+  if (d.student !== undefined) price.student = d.student;
+  if (d.pensioner !== undefined) price.pensioner = d.pensioner;
+  if (d.lunch !== undefined && price.lunch === undefined && price.min === undefined) price.lunch = d.lunch;
+  return price;
+}
+for (const id of Object.keys(discounts)) if (!source.some((s) => s.id === id)) errors.push(`discounts.ts: unknown place "${id}"`);
+
 const built: Place[] = source.map((s) => {
   const { lat, lon } = resolveCoords(s);
   const distanceM = Math.round(haversineM(ORIGIN, { lat, lon }));
@@ -93,7 +106,7 @@ const built: Place[] = source.map((s) => {
     ...(s.cluster ? { clusterId: s.cluster } : {}),
     categories: s.cat,
     format: s.fmt,
-    price: s.price ?? {},
+    price: withDiscountPrices(s),
     priceVerified: s.ok ?? false,
     includes: s.inc ?? [],
     lunchHours,
@@ -108,7 +121,8 @@ const built: Place[] = source.map((s) => {
     dislikeRisk: { level, reasons },
     ...(s.rating ? { rating: { value: s.rating[0], count: s.rating[1], source: s.rating[2] } } : {}),
     links: resolveLinks(s),
-    info: s.info ?? [],
+    discounts: discounts[s.id] ? discountKinds(discounts[s.id]!) : [],
+    info: [...(discounts[s.id]?.text ? [`Alennukset: ${discounts[s.id]!.text}`] : []), ...(s.info ?? [])],
     status: s.status ?? 'open',
     verifiedAt: s.checked ?? VERIFIED_AT,
   };

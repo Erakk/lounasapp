@@ -1,7 +1,7 @@
 import type { CategoryId } from '../data/categories';
 import { inCategory } from '../data/places';
 import { isOpenForLunch } from './openingHours';
-import type { Diet, Format, Place } from './schema';
+import type { Diet, DiscountKind, Format, Place } from './schema';
 import type { PlaceStats } from './stats';
 
 export type SortKey = 'distance' | 'price' | 'rating' | 'name' | 'stale';
@@ -20,6 +20,8 @@ export interface Filters {
   formats: Format[];
   /** Every selected diet must be available. Vegan places also satisfy "vegetarian". */
   diets: Diet[];
+  /** Every selected discount must be known for the place (students, pensioners, children). */
+  discounts: DiscountKind[];
   hideHighRisk: boolean;
   /** Only places whose price was checked from the restaurant this week. */
   verifiedPriceOnly: boolean;
@@ -45,6 +47,7 @@ export const DEFAULT_FILTERS: Filters = {
   openNow: false,
   formats: [],
   diets: [],
+  discounts: [],
   hideHighRisk: false,
   verifiedPriceOnly: false,
   showUnverified: true,
@@ -86,6 +89,7 @@ export function matches(p: Place, f: Filters, now: Date, stats: StatsMap = NO_ST
   if (f.openNow && !isOpenForLunch(p.lunchHours, now)) return false;
   if (f.formats.length && !f.formats.includes(p.format)) return false;
   if (f.diets.length && !f.diets.every((d) => hasDiet(p, d))) return false;
+  if (f.discounts?.length && !f.discounts.every((d) => p.discounts.includes(d))) return false;
   if (f.hideHighRisk && p.dislikeRisk.level === 'H') return false;
   if (f.verifiedPriceOnly && !p.priceVerified) return false;
   return true;
@@ -141,7 +145,7 @@ export function activeFilterCount(f: Filters): number {
   if (f.maxWalk !== null) n++;
   if (f.maxPrice !== null) n++;
   if (f.openNow) n++;
-  n += f.formats.length + f.diets.length;
+  n += f.formats.length + f.diets.length + (f.discounts?.length ?? 0);
   if (f.hideHighRisk) n++;
   if (f.verifiedPriceOnly) n++;
   if (!f.showUnverified) n++;
